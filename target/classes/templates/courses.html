@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Courses - TechStac</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary px-4">
+    <a class="navbar-brand" th:href="@{/}">TechStac Solutions</a>
+</nav>
+
+<section class="page-header text-center">
+    <h1>Our Courses</h1>
+    <p>Choose your career path</p>
+</section>
+
+<div class="container my-5">
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card course-card">
+                <div class="card-body text-center">
+                    <h5>Java Full Stack</h5>
+                    <p>Java, Spring Boot, Hibernate, MySQL</p>
+                    <span class="badge bg-success">6 Months</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card course-card">
+                <div class="card-body text-center">
+                    <h5>Python</h5>
+                    <p>Django, Flask, Data Science</p>
+                    <span class="badge bg-info">4 Months</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card course-card">
+                <div class="card-body text-center">
+                    <h5>Web Development</h5>
+                    <p>HTML, CSS, Bootstrap, React</p>
+                    <span class="badge bg-warning">3 Months</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer class="footer">
+    © 2026 TechStac Solutions
+</footer>
+
+</body>
+</html>

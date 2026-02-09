@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>TechStac Solutions - Student Admission</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary px-4 shadow">
+    <a class="navbar-brand fw-bold" href="/">TechStac Solutions</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" th:href="@{/}">Home</a></li>
+            <li class="nav-item"><a class="nav-link" th:href="@{/student/register}">Register</a></li>
+            <li class="nav-item"><a class="nav-link" th:href="@{/student/dashboard}">Student Dashboard</a></li>
+            <li class="nav-item"><a class="nav-link" th:href="@{/courses}">Courses</a></li>
+            <li class="nav-item"><a class="nav-link" th:href="@{/about}">About</a></li>
+            <li class="nav-item"><a class="nav-link" th:href="@{/contact}">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero d-flex align-items-center justify-content-center text-center">
+    <div class="hero-box p-5 rounded-4">
+        <h1 class="display-4 fw-bold mb-3">Build Your Career with TechStac Solutions</h1>
+        <p class="lead mb-4">Industry-ready courses in Java, Python, and Web Development</p>
+        <a th:href="@{/student/register}" class="btn btn-warning btn-lg fw-bold">Apply Now</a>
+    </div>
+</section>
+
+<!-- STUDENT DASHBOARD SECTIONS -->
+<section class="container my-5">
+    <h2 class="text-center mb-4 fw-bold">Student Dashboard</h2>
+
+    <div class="row g-4">
+        <!-- Eligibility Card -->
+        <div class="col-md-4">
+            <div class="card shadow p-3 h-100">
+                <h5 class="card-title fw-bold">Eligibility Criteria</h5>
+                <ul class="list-group list-group-flush mt-2">
+                    <li class="list-group-item">✔ Minimum qualification: 12th / Graduation</li>
+                    <li class="list-group-item">✔ Basic computer knowledge</li>
+                    <li class="list-group-item">✔ Passion to learn programming</li>
+                    <li class="list-group-item">✔ No prior coding experience required</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Documents Card -->
+        <div class="col-md-4">
+            <div class="card shadow p-3 h-100">
+                <h5 class="card-title fw-bold">Documents Required</h5>
+                <ul class="list-group list-group-flush mt-2">
+                    <li class="list-group-item">📄 Aadhar Card</li>
+                    <li class="list-group-item">📄 Educational Certificates</li>
+                    <li class="list-group-item">📄 Passport Size Photo</li>
+                    <li class="list-group-item">📄 Resume (Optional)</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Admission Rules Card -->
+        <div class="col-md-4">
+            <div class="card shadow p-3 h-100">
+                <h5 class="card-title fw-bold">Admission Rules</h5>
+                <ol class="list-group list-group-numbered mt-2">
+                    <li class="list-group-item">Fill application form correctly</li>
+                    <li class="list-group-item">Documents must be valid</li>
+                    <li class="list-group-item">Admission confirmed after approval</li>
+                    <li class="list-group-item">Fees once paid are non-refundable</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- COURSES SECTION -->
+<section class="container my-5">
+    <h2 class="text-center mb-5 fw-bold">Our Courses</h2>
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card shadow course-card h-100 text-center">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold">Java Full Stack</h5>
+                    <p>Java, Spring Boot, Hibernate, MySQL</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card shadow course-card h-100 text-center">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold">Python</h5>
+                    <p>Django, Flask, Data Science</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card shadow course-card h-100 text-center">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold">Web Development</h5>
+                    <p>HTML, CSS, Bootstrap, React</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer mt-5 text-center py-3 bg-light">
+    © 2026 TechStac Solutions | Student Admission System
+</footer>
+
+</body>
+</html>

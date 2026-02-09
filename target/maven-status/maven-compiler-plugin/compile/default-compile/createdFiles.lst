@@ -1,0 +1,7 @@
+com\techstac\admission\controller\StudentController.class
+com\techstac\admission\repository\StudentRepository.class
+com\techstac\admission\controller\AdminController.class
+com\techstac\admission\model\Student.class
+com\techstac\admission\service\StudentService.class
+com\techstac\admission\controller\PageController.class
+com\techstac\admission\AdmissionApplication.class

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Online Payment</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<div class="container mt-5 text-center">
+    <h2>Online Fees Payment</h2>
+    <p>Current Status: <b th:text="${student.paymentStatus}"></b></p>
+    <form th:action="@{/student/payment}" method="post">
+        <input type="hidden" name="studentId" th:value="${student.id}" />
+        <button type="submit" class="btn btn-success">Pay Now</button>
+    </form>
+</div>
+</body>
+</html>
